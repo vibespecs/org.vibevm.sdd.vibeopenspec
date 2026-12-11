@@ -13,7 +13,7 @@ import sys
 import tempfile
 import tomllib
 
-GROUP, NAME, VERSION = 'org.vibevm.sdd', 'vibeopenspec', '1.0.15'
+GROUP, NAME, VERSION = 'org.vibevm.sdd', 'vibeopenspec', '1.0.16'
 COORD = f'{GROUP}/{NAME}'
 KEY = f'flow:{COORD}'
 SLOT = f'vibevm/vibedeps/{GROUP}.{NAME}/{VERSION}'
